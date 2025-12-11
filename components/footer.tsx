@@ -16,10 +16,10 @@ export function Footer() {
           {/* Social Links */}
           <div className="flex justify-center gap-3 sm:gap-4">
             {[
-              { icon: Instagram, href: "#", label: "Instagram" },
+              { icon: Instagram, href: "https://instagram.com/marianomolinaprop", label: "Instagram" },
               { icon: Linkedin, href: "#", label: "LinkedIn" },
               { icon: Facebook, href: "#", label: "Facebook" },
-              { icon: Mail, href: "#", label: "Email" },
+              { icon: Mail, href: "mailto:genovesimanu@gmail.com", label: "Email" },
             ].map((social, index) => (
               <a
                 key={index}

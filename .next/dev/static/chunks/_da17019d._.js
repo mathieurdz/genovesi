@@ -1634,7 +1634,7 @@ function ContactSection() {
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                     className: "text-muted-foreground",
-                                                    children: "+54 11 5555-1234"
+                                                    children: "+54 9 112189 7029"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/contact-section.tsx",
                                                     lineNumber: 117,
@@ -1682,7 +1682,7 @@ function ContactSection() {
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                     className: "text-muted-foreground",
-                                                    children: "manuel@mlgbroker.com"
+                                                    children: "genovesimanu@gmail.com"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/contact-section.tsx",
                                                     lineNumber: 127,
@@ -2027,7 +2027,7 @@ function WhatsAppButton() {
         }
     }["WhatsAppButton.useEffect"], []);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-        href: "https://wa.me/5411555512345",
+        href: "https://wa.me/5491121897029",
         target: "_blank",
         rel: "noopener noreferrer",
         className: `fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 w-12 h-12 sm:w-14 sm:h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-all duration-300 touch-manipulation ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`,

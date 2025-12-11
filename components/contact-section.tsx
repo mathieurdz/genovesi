@@ -114,7 +114,7 @@ export function ContactSection() {
               </div>
               <div>
                 <p className="font-medium text-foreground mb-1">Teléfono</p>
-                <p className="text-muted-foreground">+54 11 5555-1234</p>
+                <p className="text-muted-foreground">+54 9 112189 7029</p>
               </div>
             </div>
 
@@ -124,7 +124,7 @@ export function ContactSection() {
               </div>
               <div>
                 <p className="font-medium text-foreground mb-1">Email</p>
-                <p className="text-muted-foreground">manuel@mlgbroker.com</p>
+                <p className="text-muted-foreground">genovesimanu@gmail.com</p>
               </div>
             </div>
 
